@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Liste Elèves</h1>
+
+    {% if eleves|length == 0 %}
+    <p>Aucun eleves ne correspond Au resultat de recherche</p>
+    {% else %}
+    <ul>
+      {% for eleve in eleves%}
+      <li>{{eleve['nom'] }} {{eleve['prenom'] }} {{eleve['classe']}}</li>
+      {% endfor %}
+    </ul>
+    {% endif %}
+  </body>
+</html>

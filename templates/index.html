@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Accueil</h1>
+{% if session['nom_utilisateur'] %}
+    <p>Bonjour {{ session['nom_utilisateur']}}, Bienvenu sur mon site !</p>
+{% else %}  
+    <p>Bonjour invité ,Bienvenu sur mon site!<p>
+{% endif %}          
+{% endblock %}

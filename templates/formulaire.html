@@ -1,0 +1,37 @@
+
+{% extends "base.html" %}
+{% block content %}
+
+    <h1>Exemples d'éléments de formulaire</h1>
+
+    <form action="{{ url_for('traitement') }}" method="POST">
+        <label for="nom">Nom :</label>
+        <input type="text" id="nom" name="nom"><br><br>
+
+        <label for="password">Mot de passe :</label>
+        <input type="password" id="password" name="password"><br><br>
+
+        <label for="email">Email :</label>
+        <input type="email" id="email" name="email"><br><br>
+
+        <p>Aimez-vous le chocolat ?</p>
+        <input type="radio" id="non" name="chocolat" value="non">
+        <label for="non">Non</label>
+        <input type="radio" id="oui" name="chocolat" value="oui">
+        <label for="oui">Oui</label><br><br>
+
+        <label for="transport">Moyen de transport :</label>
+        <select id="transport" name="transport">
+            <option value="bus">Bus</option>
+            <option value="voiture">Voiture</option>
+            <option value="velo">Vélo</option>
+        </select><br><br>
+
+        <label for="commentaire">Écrire un commentaire :</label><br>
+        <textarea id="commentaire" name="commentaire" rows="5" cols="40"></textarea><br><br>
+
+        <button type="submit">Envoyer le formulaire</button>
+    </form>
+
+    {% endblock %}
+
